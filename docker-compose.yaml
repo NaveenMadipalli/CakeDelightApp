@@ -1,0 +1,30 @@
+version: "3.8"
+
+services:
+  cakecatalog:
+    build: ./cakecatalog-service
+    container_name: cakecatalog
+    ports:
+      - "3001:3001"
+
+  order:
+    build: ./order-service
+    container_name: order
+    ports:
+      - "3002:3002"
+
+  rating:
+    build: ./rating-service
+    container_name: rating
+    ports:
+      - "3003:3003"
+
+  api-gateway:
+    build: ./api-gateway
+    container_name: api-gateway
+    ports:
+      - "3000:3000"
+    depends_on:
+      - cakecatalog
+      - order
+      - rating

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Chocolate Cake",
+    "price": 500,
+    "image": "https://res.cloudinary.com/ashudev/image/upload/v1623076144/x6svihz4ldsybxj5r3t1.jpg",
+    "cakeid": 1623076149741
+  },
+  {
+    "image": "https://res.cloudinary.com/ashudev/image/upload/v1623224686/ryq09i6xcf8uuv2airbj.jpg",
+    "name": "Molten chocolate cake",
+    "price": 315,
+    "cakeid": 1623224855198
+  },
+  {
+    "name": "Choco Lava Cake",
+    "price": 700,
+    "image": "https://res.cloudinary.com/ashudev/image/upload/v1623225127/ok6edwgmidrpaojiexg8.jpg",
+    "cakeid": 1623225131311
+  },
+  {
+    "name": "Rainbow Cake",
+    "price": 850,
+    "image": "https://res.cloudinary.com/ashudev/image/upload/v1623644400/vtvpkqbbcwrycpdnwnjg.jpg",
+    "cakeid": 1623644459435
+  },
+  {
+    "name": "Black Forest",
+    "price": 1000,
+    "image": "https://res.cloudinary.com/ashudev/image/upload/v1623737581/d0mhfkjvwqnsun9pxnbp.jpg",
+    "cakeid": 1623737599363
+  },
+  {
+    "name": "Red velvet cake",
+    "price": 500,
+    "image": "https://res.cloudinary.com/ashudev/image/upload/v1623759744/l2ibmizxsczv1o4hn548.jpg",
+    "cakeid": 1623759825564
+  }
+]

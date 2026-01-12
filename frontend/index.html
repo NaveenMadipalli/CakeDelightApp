@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cake Delight</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>🍰 Cake Delight</h1>
+
+<label for="priceFilter"><b>Filter by Price:</b></label>
+<select id="priceFilter" onchange="applyPriceFilter()">
+  <option value="">All</option>
+  <option value="300-400">300 - 400</option>
+  <option value="400-500">400 - 500</option>
+  <option value="500-600">500 - 600</option>
+  <option value="600+">600+</option>
+</select>
+
+<br><br>
+
+<div id="cakes"></div>
+
+<br>
+<a href="cart.html">🛒 View Cart</a>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
